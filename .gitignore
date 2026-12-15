@@ -1,0 +1,8 @@
+# Object files
+*.o
+
+# Executable files
+*.out
+
+# Compiled fork executable
+/linux_process_fundamentals/process_creation/fork_basic/fork_basic
