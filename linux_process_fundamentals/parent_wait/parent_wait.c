@@ -383,3 +383,17 @@ int main(void)
 
     return 0;
 }
+
+/*
+Output Example:
+Parent: PID = 11550
+Parent: Created child with PID = 11551
+Parent: Waiting for child to finish...
+Child: PID = 11551
+Child: Execution completed.
+Parent: wait() returned PID = 11551
+Parent: Child exited normally.
+Parent: Child exit status = 5
+Parent: Child has been collected.
+Parent: Execution completed.
+*/
