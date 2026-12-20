@@ -44,3 +44,14 @@ int main()
 
     return 0;
 }
+/*
+Output:
+kaviya_k@LAPTOP-BQC6TG5R:~/linux_ipc_in_c/unix_domain_sockets/04_accept_client$ ./uds_accept_server
+Server socket created successfully!
+Server socket bound successfully!
+Server is listening...
+Client connected successfully!
+Listening socket FD : 3
+Client socket FD    : 4
+Server sockets closed successfully!
+*/
