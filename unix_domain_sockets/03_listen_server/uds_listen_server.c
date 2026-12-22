@@ -43,7 +43,7 @@ int main()
     printf("Socket bound successfully!\n");
 
     // Listen for incoming client connections
-    if (listen(server_fd, 5) == -1)
+    if (listen(server_fd, 5) == -1)  //listen(server_fd, backlog) here backlog Specifies the requested maximum length of the queue for pending client connection requests.
     {
         perror("listen");
         close(server_fd);
