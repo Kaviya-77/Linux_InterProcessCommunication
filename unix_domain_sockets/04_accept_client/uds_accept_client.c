@@ -24,7 +24,7 @@ int main()
 
     printf("Client socket created successfully!\n");
 
-    // Configure server address
+    // Configure server address //- Client: This is the address of the server I want to reach.
     memset(&server_addr, 0, sizeof(server_addr));
     server_addr.sun_family = AF_UNIX;
     strcpy(server_addr.sun_path, SOCKET_PATH);

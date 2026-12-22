@@ -27,7 +27,7 @@ int main()
     // Remove an existing socket pathname, if present
     unlink(SOCKET_PATH);
 
-    // Configure socket address
+    // Configure socket address   - Server: This is the address I want to use.
     memset(&server_addr, 0, sizeof(server_addr));
     server_addr.sun_family = AF_UNIX;
     strcpy(server_addr.sun_path, SOCKET_PATH);
